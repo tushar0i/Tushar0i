@@ -6,7 +6,7 @@
 
 ### What I'm up to
 
-- 🔭 Currently doing **Full-Stack Web Development (MERN)** and **DevOps**
+- 🔭 Currently doing **Full-Stack Web Development (Flask , Django , Express , Vue , React , Next, Nuxt )** and **DevOps**
 - 🧰 Working on building projects and participating in **hackathons** .<!-- - 💌 Contact me: **tusharthakur@zohomail.in** -->
 - 🎧 Loves listening to **Electronic music** playlist 
 
