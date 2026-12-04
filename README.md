@@ -57,7 +57,7 @@
           
 
 
-<p><img align="left" src="https://github-readme-stats-two-nu-76.vercel.app/api/top-langs?username=tushar0i&show_icons=true&locale=en&layout=compact&hide_border=true&theme=github_dark_dimmed" alt="tushar0i" /></p>
+<p><img align="left" src="https://github-readme-stats-two-nu-76.vercel.app/api/top-langs?username=tusharthk&show_icons=true&locale=en&layout=compact&hide_border=true&theme=github_dark_dimmed" alt="tusharthk" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats-two-nu-76.vercel.app/api?username=tushar0i&show_icons=true&locale=en&theme=github_dark_dimmed" alt="tushar0i" /></p>
 <!-- ![metric](https://github.com/Tushar0i/Tushar0i/blob/main/github-metrics.svg) -->
@@ -67,7 +67,7 @@
 
 ### 📊 GitHub Contribution Graph
 <p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tushar0i&theme=github-compact&area=true&hide_border=true" alt="tushar0i GitHub Contribution Graph" width="600p"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tusharthk&theme=github-compact&area=true&hide_border=true" alt="tushar0i GitHub Contribution Graph" width="600p"/>
 </p>
 
 
