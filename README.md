@@ -1,4 +1,4 @@
-<a href="https://linkedin.com/in/tushar0i" target="_blank"><img src="assets/header.gif" alt="LinkedIn"/></a>
+<a href="https://linkedin.com/in/tusharthk" target="_blank"><img src="assets/header.gif" alt="LinkedIn"/></a>
 
 <!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=tushar0i&label=Profile%20views&color=blueviolet&style=for-the-badge" alt="tushar0i" />
@@ -12,7 +12,7 @@
 
 
 ### Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tushar0i) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/tushar0i) [![Leetcode](https://img.shields.io/badge/-LeetCode-ff8c00?style=flat&labelColor=ff8c00&logo=LeetCode&logoColor=white)](https://www.leetcode.com/tushar0i) [![Codeforces](https://img.shields.io/badge/Codeforces-445f9d?logo=Codeforces&logoColor=white)](https://codeforces.com/profile/tushar0i)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tusharthk) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/tusharthk) [![Leetcode](https://img.shields.io/badge/-LeetCode-ff8c00?style=flat&labelColor=ff8c00&logo=LeetCode&logoColor=white)](https://www.leetcode.com/tusharthk) [![Codeforces](https://img.shields.io/badge/Codeforces-445f9d?logo=Codeforces&logoColor=white)](https://codeforces.com/profile/tushar0i)
 
 <!-- <p> -->
   <!-- <a href="https://linkedin.com/in/tushar0i" target="_blank"><img src="https://www.svgrepo.com/show/475661/linkedin-color.svg" alt="LinkedIn" height="30" width="40" /></a>
@@ -59,7 +59,7 @@
 
 <p><img align="left" src="https://github-readme-stats-two-nu-76.vercel.app/api/top-langs?username=tusharthk&show_icons=true&locale=en&layout=compact&hide_border=true&theme=github_dark_dimmed" alt="tusharthk" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats-two-nu-76.vercel.app/api?username=tushar0i&show_icons=true&locale=en&theme=github_dark_dimmed" alt="tushar0i" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats-two-nu-76.vercel.app/api?username=tusharthk&show_icons=true&locale=en&theme=github_dark_dimmed" alt="tushar0i" /></p>
 <!-- ![metric](https://github.com/Tushar0i/Tushar0i/blob/main/github-metrics.svg) -->
 
 <!-- ![snake gif](https://github.com/Tushar0i/Tushar0i/blob/output/github-snake-dark.svg) -->
